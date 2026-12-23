@@ -1,0 +1,6 @@
+# Editor settings
+/.vscode
+
+
+# Compiled binary from `go build`
+/pokedexcli
